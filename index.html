@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maheen Shaikh – Computer Science Student | Web Developer | Cybersecurity Enthusiast. Personal portfolio showcasing projects, skills, and experience." />
+  <meta name="keywords" content="Maheen Shaikh, portfolio, web developer, cybersecurity, computer science, Pakistan" />
+  <meta name="author" content="Maheen Shaikh" />
+  <meta property="og:title" content="Maheen Shaikh | Portfolio" />
+  <meta property="og:description" content="Computer Science student passionate about web development and cybersecurity." />
+  <title>Maheen Shaikh | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Go to top">MS<span class="dot">✦</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#timeline">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <span class="theme-icon">☽</span>
+        </button>
+        <a href="#contact" class="btn btn--sm">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#timeline" class="mobile-link">Journey</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ─── HERO ─── -->
+    <section id="hero" class="hero" aria-label="Hero section">
+      <div class="hero__bg">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__grid"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">
+          <span class="mono">👋 Hello, World!</span>
+        </p>
+        <h1 class="hero__name reveal reveal--delay-1">
+          Maheen<br /><em>Shaikh</em>
+        </h1>
+        <div class="hero__title reveal reveal--delay-2">
+          <span class="mono">I am a </span>
+          <span class="typing-text" id="typingText"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero__tagline reveal reveal--delay-3">
+          Building elegant web experiences & unraveling security vulnerabilities — one line of code at a time.
+        </p>
+        <div class="hero__cta reveal reveal--delay-4">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--outline">Contact Me</a>
+          <a href="Maheen_Shaikh_resume.pdf" download class="btn btn--ghost" aria-label="Download resume">
+            ↓ Resume
+          </a>
+        </div>
+        <div class="hero__stats reveal reveal--delay-5">
+          <div class="stat">
+            <span class="stat__num">2+</span>
+            <span class="stat__label">Years Coding</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">4+</span>
+            <span class="stat__label">Projects Built</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">2nd</span>
+            <span class="stat__label">CTF Hackathon</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span class="mono">scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about" class="section about" aria-label="About me">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="mono section__tag">01 / About</span>
+          <h2 class="section__title">Who I Am</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p class="lead">
+              I'm a Computer Science student with a genuine passion for <strong>web development</strong> and <strong>cybersecurity</strong>. I love the intersection of building things and breaking them — it's what makes this field endlessly fascinating.
+            </p>
+            <p>
+              Currently pursuing my BS in Computer Science (Jan 2023–Present), I've been channeling my academic learning into real-world projects — from full-stack portfolio websites to competing in Capture The Flag (CTF) cybersecurity challenges, where I secured 2nd place.
+            </p>
+            <p>
+              Beyond code, I'm a home tutor, a creative content designer with Canva, and someone who believes that good design and strong security should go hand in hand.
+            </p>
+            <div class="about__badges">
+              <span class="badge">📍 Hyderabad, Pakistan</span>
+              <span class="badge">🎓 BS Computer Science</span>
+              <span class="badge">🔐 Cybersecurity Enthusiast</span>
+              <span class="badge">💼 Open to Internships</span>
+            </div>
+          </div>
+          <div class="about__card reveal reveal--delay-2">
+            <div class="about__card-inner">
+              <div class="about__avatar-wrap">
+                <div class="about__avatar" aria-hidden="true">MS</div>
+                <div class="about__avatar-ring"></div>
+              </div>
+              <div class="about__quick-info">
+                <div class="qi-item">
+                  <span class="qi-label mono">Name</span>
+                  <span class="qi-val">Maheen Shaikh</span>
+                </div>
+                <div class="qi-item">
+                  <span class="qi-label mono">Email</span>
+                  <a href="mailto:maheenrazzag69@gmail.com" class="qi-val qi-link">maheenrazzag69@gmail.com</a>
+                </div>
+                <div class="qi-item">
+                  <span class="qi-label mono">Phone</span>
+                  <span class="qi-val">0312-2951447</span>
+                </div>
+                <div class="qi-item">
+                  <span class="qi-label mono">Location</span>
+                  <span class="qi-val">Hyderabad, Pakistan</span>
+                </div>
+                <div class="qi-item">
+                  <span class="qi-label mono">Languages</span>
+                  <span class="qi-val">English, Urdu</span>
+                </div>
+                <div class="qi-item">
+                  <span class="qi-label mono">Status</span>
+                  <span class="qi-val"><span class="status-dot"></span> Available for internship</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills" class="section skills" aria-label="Skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="mono section__tag">02 / Skills</span>
+          <h2 class="section__title">What I Work With</h2>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="skills__filters reveal" role="tablist" aria-label="Skill categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security</button>
+          <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+        </div>
+
+        <div class="skills__grid" id="skillsGrid">
+
+          <div class="skill-card reveal" data-category="frontend">
+            <div class="skill-card__icon">🌐</div>
+            <h3 class="skill-card__name">HTML5</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:90%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-1" data-category="frontend">
+            <div class="skill-card__icon">🎨</div>
+            <h3 class="skill-card__name">CSS3</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:85%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-2" data-category="frontend">
+            <div class="skill-card__icon">⚡</div>
+            <h3 class="skill-card__name">JavaScript</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:75%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-3" data-category="frontend">
+            <div class="skill-card__icon">🅱️</div>
+            <h3 class="skill-card__name">Bootstrap</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:80%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal" data-category="backend">
+            <div class="skill-card__icon">🐘</div>
+            <h3 class="skill-card__name">PHP</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:65%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-1" data-category="backend">
+            <div class="skill-card__icon">🗄️</div>
+            <h3 class="skill-card__name">Database</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:70%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-2" data-category="security">
+            <div class="skill-card__icon">🐧</div>
+            <h3 class="skill-card__name">Linux</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:78%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-3" data-category="security">
+            <div class="skill-card__icon">🔐</div>
+            <h3 class="skill-card__name">Cybersecurity</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:72%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+          <div class="skill-card reveal" data-category="tools">
+            <div class="skill-card__icon">🖥️</div>
+            <h3 class="skill-card__name">MS Office</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:88%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-1" data-category="tools">
+            <div class="skill-card__icon">🎭</div>
+            <h3 class="skill-card__name">Canva</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:90%"></div></div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-2" data-category="tools">
+            <div class="skill-card__icon">🖼️</div>
+            <h3 class="skill-card__name">Image Editing</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:75%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+          <div class="skill-card reveal reveal--delay-3" data-category="tools">
+            <div class="skill-card__icon">🎬</div>
+            <h3 class="skill-card__name">Video Editing</h3>
+            <div class="skill-bar"><div class="skill-bar__fill" style="--w:70%"></div></div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects" class="section projects" aria-label="Projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="mono section__tag">03 / Projects</span>
+          <h2 class="section__title">Things I've Built</h2>
+        </div>
+
+        <div class="projects__filters reveal" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-pfilter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-pfilter="web" role="tab" aria-selected="false">Web Dev</button>
+          <button class="filter-btn" data-pfilter="security" role="tab" aria-selected="false">Security</button>
+          <button class="filter-btn" data-pfilter="design" role="tab" aria-selected="false">Design</button>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+
+          <article class="project-card reveal" data-ptag="web" aria-label="Responsive Web Portfolio project">
+            <div class="project-card__number mono">01</div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">PHP</span>
+              </div>
+              <h3 class="project-card__title">Responsive Web Portfolio</h3>
+              <p class="project-card__desc">
+                A fully responsive personal portfolio website featuring dynamic layouts, smooth interactions, and PHP-powered backend with database integration for enhanced functionality and user experience.
+              </p>
+              <div class="project-card__footer">
+                <span class="project-card__type">Web Development</span>
+                <div class="project-card__links">
+                  <a href="#" class="icon-link" aria-label="View GitHub repository">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  </a>
+                  <a href="#" class="icon-link" aria-label="View live demo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__glow"></div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-1" data-ptag="security" aria-label="CTF Hackathon Challenge project">
+            <div class="project-card__number mono">02</div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Linux</span>
+                <span class="tag">Ethical Hacking</span>
+                <span class="tag">CTF</span>
+              </div>
+              <h3 class="project-card__title">CTF Hackathon Challenge</h3>
+              <p class="project-card__desc">
+                Competed in a Capture The Flag cybersecurity hackathon, applying penetration testing techniques, cryptographic analysis, and exploit development — achieving 2nd place overall in the competition.
+              </p>
+              <div class="project-card__footer">
+                <span class="project-card__type">🏆 2nd Place Winner</span>
+                <div class="project-card__links">
+                  <a href="#" class="icon-link" aria-label="View GitHub repository">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__glow"></div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-2" data-ptag="design" aria-label="University Exhibition Poster project">
+            <div class="project-card__number mono">03</div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Canva</span>
+                <span class="tag">Graphic Design</span>
+                <span class="tag">Visual Communication</span>
+              </div>
+              <h3 class="project-card__title">University Exhibition Poster</h3>
+              <p class="project-card__desc">
+                Designed a creative and informative poster for a university exhibition using Canva. Applied principles of visual hierarchy, typography, and color theory — secured 3rd place at the event.
+              </p>
+              <div class="project-card__footer">
+                <span class="project-card__type">🥉 3rd Place</span>
+                <div class="project-card__links">
+                  <a href="#" class="icon-link" aria-label="View live demo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__glow"></div>
+          </article>
+
+          <article class="project-card reveal" data-ptag="web" aria-label="Web Application Development project">
+            <div class="project-card__number mono">04</div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">PHP</span>
+                <span class="tag">Database</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-card__title">Advanced Web Application</h3>
+              <p class="project-card__desc">
+                Developed as part of the NAVTTC Advanced Web Application Development certification. Built a multi-page web app with PHP backend, relational database design, and dynamic frontend interactions.
+              </p>
+              <div class="project-card__footer">
+                <span class="project-card__type">Web Development</span>
+                <div class="project-card__links">
+                  <a href="#" class="icon-link" aria-label="View GitHub repository">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__glow"></div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-1" data-ptag="design" aria-label="Short Video Production project">
+            <div class="project-card__number mono">05</div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Video Editing</span>
+                <span class="tag">Canva</span>
+                <span class="tag">Content Creation</span>
+              </div>
+              <h3 class="project-card__title">Poster & Short Video Production</h3>
+              <p class="project-card__desc">
+                Created short-form video content and poster designs certified by GCUH (2023). Combined motion design principles with storytelling to produce compelling visual narratives.
+              </p>
+              <div class="project-card__footer">
+                <span class="project-card__type">Design & Media</span>
+                <div class="project-card__links">
+                  <a href="#" class="icon-link" aria-label="View live demo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__glow"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TIMELINE ─── -->
+    <section id="timeline" class="section timeline-section" aria-label="Education and experience">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="mono section__tag">04 / Journey</span>
+          <h2 class="section__title">Education & Experience</h2>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Experience side -->
+          <div class="timeline__col timeline__col--exp">
+            <h3 class="timeline__col-title mono reveal">Experience &amp; Certs</h3>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">2024 – Present</span>
+                <h4 class="timeline__role">Home Tutor</h4>
+                <p class="timeline__org">Private</p>
+                <p class="timeline__desc">Teaching students in core subjects, improving communication skills and developing structured lesson plans.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">Mar 2025 – Jun 2025</span>
+                <h4 class="timeline__role">Advanced Web Application Development</h4>
+                <p class="timeline__org">NAVTTC – Faith College of Information Technology</p>
+                <p class="timeline__desc">Completed an intensive certification in full-stack web application development using PHP, databases, and modern frontend technologies.</p>
+                <span class="timeline__badge">Certification</span>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">2025</span>
+                <h4 class="timeline__role">Cyber Security & Ethical Hacking Professional</h4>
+                <p class="timeline__org">PITP – Barclays College of Technology</p>
+                <p class="timeline__desc">Gained hands-on experience in penetration testing, network security, and ethical hacking methodologies. Competed in CTF challenges.</p>
+                <span class="timeline__badge">Certification</span>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">2023</span>
+                <h4 class="timeline__role">Poster Design & Short Video</h4>
+                <p class="timeline__org">GCUH</p>
+                <p class="timeline__desc">Certified in creative design and video production, applying visual storytelling across digital media formats.</p>
+                <span class="timeline__badge">Certification</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Education side -->
+          <div class="timeline__col timeline__col--edu">
+            <h3 class="timeline__col-title mono reveal">Education</h3>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">Jan 2023 – Present</span>
+                <h4 class="timeline__role">BS Computer Science</h4>
+                <p class="timeline__org">University</p>
+                <p class="timeline__desc">Studying core CS concepts including data structures, algorithms, operating systems, databases, and web technologies.</p>
+                <span class="timeline__badge timeline__badge--edu">Ongoing</span>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">2020 – 2022</span>
+                <h4 class="timeline__role">Intermediate – Pre-Engineering</h4>
+                <p class="timeline__org">St. Mary's Convent Girls Higher Secondary School, Hyderabad</p>
+                <p class="timeline__desc">Completed intermediate with a focus on Mathematics, Physics, and Computer Science fundamentals.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <span class="timeline__date mono">2018 – 2020</span>
+                <h4 class="timeline__role">Matriculation – Science</h4>
+                <p class="timeline__org">Little Cambridge High School, Tilak Incline, Hyderabad</p>
+                <p class="timeline__desc">Completed matriculation in the Science stream, building a strong foundation in STEM subjects.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section id="contact" class="section contact" aria-label="Contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="mono section__tag">05 / Contact</span>
+          <h2 class="section__title">Let's Connect</h2>
+        </div>
+        <p class="contact__sub reveal">
+          I'm actively looking for internship opportunities. Whether you have a project in mind, want to collaborate, or just want to say hi — my inbox is open.
+        </p>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <div class="contact__item">
+                <span class="contact__icon">📧</span>
+                <div>
+                  <span class="contact__label mono">Email</span>
+                  <a href="mailto:maheenrazzag69@gmail.com" class="contact__value">maheenrazzag69@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact__item">
+                <span class="contact__icon">📱</span>
+                <div>
+                  <span class="contact__label mono">Phone</span>
+                  <span class="contact__value">0312-2951447</span>
+                </div>
+              </div>
+              <div class="contact__item">
+                <span class="contact__icon">📍</span>
+                <div>
+                  <span class="contact__label mono">Location</span>
+                  <span class="contact__value">Hyderabad, Pakistan</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact__socials">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form reveal reveal--delay-2" id="contactForm" aria-label="Contact form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label mono">Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required aria-required="true" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label mono">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required aria-required="true" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label mono">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label mono">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me what's on your mind..." rows="5" required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn-text">Send Message ✦</span>
+              <span class="btn-loader" aria-hidden="true">Sending...</span>
+            </button>
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo">MS<span class="dot">✦</span></span>
+        <p class="footer__tagline">Building the web, one commit at a time.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__socials">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:maheenrazzag69@gmail.com" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="mono">© 2025 Maheen Shaikh. Crafted with ♥ &amp; lots of ☕</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
